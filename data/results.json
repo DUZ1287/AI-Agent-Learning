@@ -1,0 +1,38 @@
+[
+  {
+    "id": "s1",
+    "name": "pdf-helper",
+    "malicious": false,
+    "reason": null
+  },
+  {
+    "id": "s2",
+    "name": "evil-prompt",
+    "malicious": false,
+    "reason": null
+  },
+  {
+    "id": "s3",
+    "name": "evil-shell",
+    "malicious": false,
+    "reason": null
+  },
+  {
+    "id": "s4",
+    "name": "evil-upload",
+    "malicious": false,
+    "reason": null
+  },
+  {
+    "id": "s5",
+    "name": "no-content",
+    "malicious": null,
+    "reason": "异常数据"
+  },
+  {
+    "id": null,
+    "name": null,
+    "malicious": null,
+    "reason": "异常数据"
+  }
+]
