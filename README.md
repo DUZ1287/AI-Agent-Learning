@@ -10,3 +10,10 @@ A 9-week AI Agent development journey covering Python, FastAPI, databases, LLM, 
 ```sh
 python week01_python_http/tests/test_scanner.py
 ```
+
+## 深度学习笔记
+
+基于 Datawhale [deep-learning-notes](https://github.com/datawhalechina/deep-learning-notes/tree/main/zh) 整理的核心学习笔记（详见 [`deep_learning_notes/`](./deep_learning_notes/)）：
+
+- [Chapter 1 · 深度学习简介](./deep_learning_notes/ch01_introduction.md)：参数化函数视角、损失函数、计算图与正反向传播、梯度下降及高维空间优化直觉。
+- [Chapter 2 · PyTorch 入门](./deep_learning_notes/ch02_pytorch_introduction.md)：动态图与自动微分（VJP/JVP）、梯度模式控制、`Dataset`/`DataLoader` 数据管道、`nn.Module` 状态管理、优化器、标准训练循环与 Checkpoint 断点续训。
