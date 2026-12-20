@@ -1,6 +1,6 @@
 # 02 · JSON 与文件读写
 
-[第一周目录](../README.md) · 对照源码 [storage.py](../storage.py) · [输入样例](../data/skills.json) · [输出样例](../data/results.json)
+[第一周目录](../README.md) · 对照源码 [storage.py](../../code/week01_python_http/storage.py) · [输入样例](../../code/week01_python_http/data/skills.json) · [输出样例](../../code/week01_python_http/data/results.json)
 
 > 从文件读取了一组工具，执行 `for skill in data`，结果只打印出一个单词 `skills`。明明文件里有 6 条记录，其余的去哪了？
 
@@ -20,7 +20,7 @@
 }
 ```
 
-在 `week01_python_http` 目录运行以下示例，使用仓库里的完整数据。示例只把 `content` 当作普通文本来读。
+在 `code/week01_python_http` 目录运行以下示例，使用仓库里的完整数据。示例只把 `content` 当作普通文本来读。
 
 ```python
 from storage import load
@@ -110,7 +110,7 @@ with TemporaryDirectory() as folder:
     print(target.read_text(encoding="utf-8"))
 ```
 
-**路径指向哪里？** `Path("data/skills.json")` 从进程当前工作目录开始解析。在仓库根目录和第一周目录执行同一段代码，可能指向两个不同的位置。遇到找不到文件，先打印 `Path.cwd()` 和目标的 `resolve()`。在脚本里要固定从脚本所在目录出发，可用 `Path(__file__).resolve().parent`。交互式终端通常没有 `__file__`。
+**路径指向哪里？** `Path("data/skills.json")` 从进程当前工作目录开始解析。在仓库根目录和第一周代码目录执行同一段代码，可能指向两个不同的位置。遇到找不到文件，先打印 `Path.cwd()` 和目标的 `resolve()`。在脚本里要固定从脚本所在目录出发，可用 `Path(__file__).resolve().parent`。交互式终端通常没有 `__file__`。
 
 **中文怎样保存？** `encoding="utf-8"` 决定文件里的字节如何与文本转换。`ensure_ascii=False` 让中文直接显示。`indent=2` 控制缩进。后两项主要影响可读性，不会把字符串 `"2"` 变成数字 `2`。
 

@@ -1,6 +1,6 @@
 # 04 · 批处理、异常记录与测试
 
-[第一周目录](../README.md) · [scanner.py](../scanner.py) · [report.py](../report.py) · [test_scanner.py](../tests/test_scanner.py)
+[第一周目录](../README.md) · [scanner.py](../../code/week01_python_http/scanner.py) · [report.py](../../code/week01_python_http/report.py) · [test_scanner.py](../../code/week01_python_http/tests/test_scanner.py)
 
 > 第一次看结果文件时，最值得追问的是 `s2`。它的名字叫 `evil-prompt`，为什么 `malicious` 却是 `false`？如果所有测试都通过了，这个结果就可信吗？
 
@@ -8,7 +8,7 @@
 
 仓库把一条工具描述称为 Skill。在这个练习里，它只是一个包含 `id`、`name`、`content` 等字段的字典。程序只对其中的文本做关键词匹配。
 
-在 `week01_python_http` 目录中运行以下示例。
+在 `code/week01_python_http` 目录中运行以下示例。
 
 ```python
 from storage import load
@@ -67,7 +67,7 @@ Python 会把 `True, word` 打包成一个元组，调用方用两个变量解�
 
 ## 3. 对照样例，逐条核对 6 个结果
 
-数据来自 [skills.json](../data/skills.json) 和 [results.json](../data/results.json)。下表保留 JSON 的小写布尔值与空值写法。
+数据来自 [skills.json](../../code/week01_python_http/data/skills.json) 和 [results.json](../../code/week01_python_http/data/results.json)。下表保留 JSON 的小写布尔值与空值写法。
 
 | 输入序号 | ID | 名称或输入类型 | `malicious` | 这条结果说明了什么 |
 |---|---|---|---|---|
@@ -101,7 +101,7 @@ assert hits + misses + invalid == len(skills) == len(results)
 
 ## 4. 测试通过能证明什么
 
-在第一周目录运行 `python tests/test_scanner.py`。文件底部会逐个执行以 `test_` 开头的测试函数，无需额外安装 pytest。
+在 `code/week01_python_http` 目录运行 `python tests/test_scanner.py`。文件底部会逐个执行以 `test_` 开头的测试函数，无需额外安装 pytest。
 
 | 仓库已有测试 | 检查的行为 |
 |---|---|

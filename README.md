@@ -1,17 +1,37 @@
 # AI-Agent-Learning
-A 9-week AI Agent development journey covering Python, FastAPI, databases, LLM, RAG, MCP, Agent Security, and hands-on engineering projects.
 
-## 学习目录
+用 9 周时间从 Python 和 HTTP 学起，逐步开发 **AgentRadar**。这个技术研究助手的目标是自主获取资料、调用工具、分析信息并生成研究报告。
 
-[第 1 周 · Python 与 HTTP](./week01_python_http/) 收录 HTTP 请求练习、Skill 扫描练习、样例数据和测试。
+**当前进度** · [第 3 周 Day 1 · 大语言模型基础与 Agent 开发实践](./week03_llm_agent/day01_1.1_llm_basics.md)
 
-在仓库根目录运行扫描器测试：
+## 9 周学习计划
+
+| 周次 | 学习重点 | 实践目标 | 进度 |
+| --- | --- | --- | --- |
+| [第 1 周](./week01_python_http/) | Python、HTTP、Git | 编写数据获取与处理程序，为批处理逻辑编写测试 | 主要练习已完成 |
+| 第 2 周 | FastAPI、数据库、后端基础 | 用 API 接收并校验数据，练习数据库读写 | 暂缓，第 6 周补学 |
+| [第 3 周](./week03_llm_agent/) | LLM、Function Calling、Agent Loop、Agent Harness | 用 Python 手写能连续调用工具并按条件停止的 Agent | 进行中 |
+| 第 4 周 | Pi 核心源码、LangGraph、状态管理 | 保存执行状态，让工作流中断后可以恢复 | 待开始 |
+| 第 5 周 | Tools、MCP、Skills | 搭建可扩展的工具系统，接入新工具 | 待开始 |
+| 第 6 周 | 上下文工程、记忆系统、后端补课 | 支持多轮对话和长期任务，补齐后端基础 | 待开始 |
+| 第 7 周 | RAG、Embedding、混合检索、Rerank | 建立个人技术知识库，检索并引用原文 | 待开始 |
+| 第 8 周 | Multi-Agent、异步、缓存、任务调度 | 让多个 Agent 协作完成自动化研究任务 | 待开始 |
+| 第 9 周 | 系统评估、性能优化、部署、面试准备 | 部署完整的 AgentRadar，演示项目并复盘评测结果 | 待开始 |
+
+## 笔记与代码
+
+根目录下的 `weekXX_*` 文件夹只存放学习笔记。练习源码、样例数据和测试统一放在 [`code/`](./code/) 下，按周分组。
+
+| 学习笔记 | 配套练习 |
+| --- | --- |
+| [第 1 周 · Python 与 HTTP](./week01_python_http/) | [源码](./code/week01_python_http/) · [样例数据](./code/week01_python_http/data/) · [测试](./code/week01_python_http/tests/test_scanner.py) |
+| [第 3 周 · 大语言模型基础与 Agent 开发实践](./week03_llm_agent/day01_1.1_llm_basics.md) | 笔记内含工具调用和结果校验示例 |
+
+在仓库根目录运行第 1 周的测试
 
 ```sh
-python week01_python_http/tests/test_scanner.py
+python code/week01_python_http/tests/test_scanner.py
 ```
-
-[第 3 周 · Day 1 · 1.1 大语言模型基础与 Agent 开发实践](./week03_llm_agent/day01_1.1_llm_basics.md) 介绍文本生成、参数量化、训练与对齐，并用技术周报和企业问答演示工具调用与幻觉排查。
 
 ## 深度学习笔记
 

@@ -1,6 +1,6 @@
 # 03 · 用 Requests 发送 HTTP 请求
 
-[第一周目录](../README.md) · 对照源码 [http_status.py](../http_status.py) · [http_body.py](../http_body.py)
+[第一周目录](../README.md) · 对照源码 [http_status.py](../../code/week01_python_http/http_status.py) · [http_body.py](../../code/week01_python_http/http_body.py)
 
 > 天气接口返回了 `200 OK`，但响应体是一个 HTML 页面。程序应该把这次查询标记为成功吗？
 
@@ -8,7 +8,7 @@ HTTP 状态码可以告诉我们服务器如何处理请求。天气工具还要
 
 ## 1. 把一次请求拆开看
 
-在 `week01_python_http` 目录中使用当前 Python 环境安装依赖并运行仓库脚本。两份脚本会访问公开的 httpbin 服务，示例只使用虚构数据。
+在 `code/week01_python_http` 目录中使用当前 Python 环境安装依赖并运行仓库脚本。两份脚本会访问公开的 httpbin 服务，示例只使用虚构数据。
 
 ```sh
 python -m pip install requests

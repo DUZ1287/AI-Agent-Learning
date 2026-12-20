@@ -1,6 +1,6 @@
 # 01 · Python 数据处理与函数返回值
 
-[第一周目录](../README.md) · 对照源码 [Path.py](../Path.py)
+[第一周目录](../README.md) · 对照源码 [Path.py](../../code/week01_python_http/Path.py)
 
 > 给定一组工具记录，查找 `id` 为 2 的那一条。如果没有找到，调用方怎么知道是“没找到”，还是函数只负责打印？
 

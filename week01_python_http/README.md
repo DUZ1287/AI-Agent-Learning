@@ -10,26 +10,28 @@
 
 | 笔记 | 从一个具体问题开始 | 对照源码 |
 |---|---|---|
-| [01 · Python 数据处理](notes/01_python_basics.md) | 查找第 2 条记录时，为什么只看了第 1 条就返回了？ | [Path.py](Path.py) |
-| [02 · JSON 与文件读写](notes/02_json_files.md) | 同一个循环，为什么有时拿到字典，有时拿到字符串？ | [storage.py](storage.py) · [输入样例](data/skills.json) |
-| [03 · HTTP 请求与响应](notes/03_http_requests.md) | 服务器返回 200，为什么程序仍可能拿不到数据？ | [http_status.py](http_status.py) · [http_body.py](http_body.py) |
-| [04 · 批处理与测试](notes/04_batch_and_tests.md) | 如何让单条异常可追踪，并验证 6 条输入各自的去向？ | [scanner.py](scanner.py) · [report.py](report.py) · [测试](tests/test_scanner.py) |
+| [01 · Python 数据处理](notes/01_python_basics.md) | 查找第 2 条记录时，为什么只看了第 1 条就返回了？ | [Path.py](../code/week01_python_http/Path.py) |
+| [02 · JSON 与文件读写](notes/02_json_files.md) | 同一个循环，为什么有时拿到字典，有时拿到字符串？ | [storage.py](../code/week01_python_http/storage.py) · [输入样例](../code/week01_python_http/data/skills.json) |
+| [03 · HTTP 请求与响应](notes/03_http_requests.md) | 服务器返回 200，为什么程序仍可能拿不到数据？ | [http_status.py](../code/week01_python_http/http_status.py) · [http_body.py](../code/week01_python_http/http_body.py) |
+| [04 · 批处理与测试](notes/04_batch_and_tests.md) | 如何让单条异常可追踪，并验证 6 条输入各自的去向？ | [scanner.py](../code/week01_python_http/scanner.py) · [report.py](../code/week01_python_http/report.py) · [测试](../code/week01_python_http/tests/test_scanner.py) |
 
 第 1、2、4 篇可以离线复现。第 3 篇使用 httpbin 观察 HTTP 请求，文末也提供了不联网的测试方法。各篇中的简化示例和改进建议会单独标明。
 
 ## 先跑一次
 
+[打开第一周代码目录](../code/week01_python_http/)
+
 在仓库根目录打开终端。以下命令按 Python 3.10 或更高版本编写。
 
 ```sh
-cd week01_python_http
+cd code/week01_python_http
 python Path.py
 python tests/test_scanner.py
 ```
 
 第一条 Python 命令会打印一条记录和一个 `None`。第二条会依次执行 5 个测试，全部成功时最后一行是“全部通过”。
 
-保持在本目录，运行下面这条命令即可查看样例统计。它只读取数据，不会改写已有的 [结果文件](data/results.json)。
+保持在代码目录 `code/week01_python_http`，运行下面这条命令即可查看样例统计。它只读取数据，不会改写已有的 [结果文件](../code/week01_python_http/data/results.json)。
 
 ```sh
 python -c "from storage import load; from scanner import scan_all; from report import summary; print(summary(scan_all(load('data/skills.json')['skills'])))"
