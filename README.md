@@ -11,6 +11,8 @@ A 9-week AI Agent development journey covering Python, FastAPI, databases, LLM, 
 python week01_python_http/tests/test_scanner.py
 ```
 
+[第 3 周 · Day 1 · 1.1 大语言模型基础与 Agent 开发实践](./week03_llm_agent/day01_1.1_llm_basics.md) 介绍文本生成、参数量化、训练与对齐，并用技术周报和企业问答演示工具调用与幻觉排查。
+
 ## 深度学习笔记
 
 基于 Datawhale [deep-learning-notes](https://github.com/datawhalechina/deep-learning-notes/tree/main/zh) 整理的核心学习笔记（详见 [`deep_learning_notes/`](./deep_learning_notes/)）：
