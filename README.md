@@ -40,3 +40,5 @@ python code/week01_python_http/tests/test_scanner.py
 
 - [Chapter 1 · 深度学习简介](./deep_learning_notes/ch01_introduction.md)：参数化函数视角、损失函数、计算图与正反向传播、梯度下降及高维空间优化直觉。
 - [Chapter 2 · PyTorch 入门](./deep_learning_notes/ch02_pytorch_introduction.md)：动态图与自动微分（VJP/JVP）、梯度模式控制、`Dataset`/`DataLoader` 数据管道、`nn.Module` 状态管理、优化器、标准训练循环与 Checkpoint 断点续训。
+- [Chapter 3 · 多层感知机（MLP）](./deep_learning_notes/ch03_multi_layer_perceptron.md)：从线性分类器到隐藏层、雅可比矩阵与 VJP、激活函数（Sigmoid/Tanh/ReLU）、Softmax 与交叉熵联合反向传播、线性层梯度推导、NumPy 从零训练 MNIST、数值梯度检查与 PyTorch `nn.Module` 对照实现。
+- [Chapter 4 · 优化算法与学习率调度](./deep_learning_notes/ch04_optimization_algorithms.md)：从梯度下降到 Mini-batch SGD、Momentum 与 Nesterov、Adagrad/RMSprop/Adadelta、Adam 与偏差修正、AdamW 解耦权重衰减、Muon 矩阵正交化更新、17 种优化器选型地图与学习率调度器（Warmup/Cosine/OneCycle 等）。
